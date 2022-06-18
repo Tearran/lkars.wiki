@@ -1,1 +1,1 @@
-# - Failures are steps we must take make to achieve success
+# - Temperary Failures are steps we must take to achieve success
